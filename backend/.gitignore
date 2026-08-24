@@ -1,0 +1,10 @@
+.env
+
+venv/
+__pycache__/
+.runtime/
+
+# Runtime logs (never commit)
+flask.log
+flask.log.*
+*.log
